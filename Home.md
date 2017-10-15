@@ -1,4 +1,4 @@
-#Risk Game
+# Risk Game
 
 ## Created for Comp 345 Fall 2017 class at Concordia University (group 13)
 
